@@ -8,8 +8,8 @@ I build data-driven applications and analytical workflows that turn raw datasets
 
 | Project | What it does | Links |
 | --- | --- | --- |
-| **Smart E-Commerce Insights** | An analytics dashboard for customer segmentation (RFM and K-Means), product recommendations (association rules), and sales forecasting (ARIMA/SARIMA). | [Repository](https://github.com/CROWNxLUFFY/Smart-E-Commerce-Insights) · [Live demo](https://smart-e-commerce-insights.vercel.app/) |
-| **ML Studio — Low-Code ML Platform** | A web application for CSV exploration, automated preprocessing, classification, regression, clustering, model comparison, and batch predictions. | [Repository](https://github.com/CROWNxLUFFY/low-code-ml-platform) · [Live demo](https://low-code-ml-platform.vercel.app/) |
+| **Smart E-Commerce Insights** | An analytics dashboard for customer segmentation (RFM and K-Means), product recommendations (association rules), and sales forecasting (ARIMA/SARIMA). | [Repository](https://github.com/anvabhijit/Smart-E-Commerce-Insights) · [Live demo](https://smart-e-commerce-insights.vercel.app/) |
+| **ML Studio — Low-Code ML Platform** | A web application for CSV exploration, automated preprocessing, classification, regression, clustering, model comparison, and batch predictions. | [Repository](https://github.com/anvabhijit/low-code-ml-platform) · [Live demo](https://low-code-ml-platform.vercel.app/) |
 
 ## Data science & analytics projects
 
@@ -17,12 +17,12 @@ The following six projects were originally completed as part of Internshala Data
 
 | Project | Focus | Tools & techniques |
 | --- | --- | --- |
-| [Book Price & Rating Analysis](https://github.com/CROWNxLUFFY/Predictive-Modelling-Web-Scraped-Data) | Web scraping, exploratory analysis, predictive modelling | Python, BeautifulSoup, regression, Power BI |
-| [Financial Risk Analysis](https://github.com/CROWNxLUFFY/Financial-Risk-Analysis) | Transaction analysis, account profiling, statistical risk indicators, hypothesis testing | Python, pandas, SciPy, Jupyter |
-| [Market Basket Analysis](https://github.com/CROWNxLUFFY/Market-Basket-Analysis) | Customer behavior, segmentation, category associations | Python, K-Means, support, confidence, lift |
-| [Logistics Optimization for Delivery Routes](https://github.com/CROWNxLUFFY/Logistics-Optimization-Delivery-Routes) | Delivery delays, route and warehouse performance, service KPIs | SQL, SQLite, Python, BI-ready reporting |
-| [Retail Customer Retention Analytics](https://github.com/CROWNxLUFFY/Retail-Customer-Retention-Analytics) | Retention, loyalty, repeat purchases, customer value | Power Query, DAX, Python, interactive dashboard |
-| [Social Media Analytics for Strategic Branding](https://github.com/CROWNxLUFFY/Social-Media-Analytics-Strategic-Branding) | Engagement, campaign efficiency, hashtag performance, follower growth | Excel, formulas, charts, Python |
+| [Book Price & Rating Analysis](https://github.com/anvabhijit/Predictive-Modelling-Web-Scraped-Data) | Web scraping, exploratory analysis, predictive modelling | Python, BeautifulSoup, regression, Power BI |
+| [Financial Risk Analysis](https://github.com/anvabhijit/Financial-Risk-Analysis) | Transaction analysis, account profiling, statistical risk indicators, hypothesis testing | Python, pandas, SciPy, Jupyter |
+| [Market Basket Analysis](https://github.com/anvabhijit/Market-Basket-Analysis) | Customer behavior, segmentation, category associations | Python, K-Means, support, confidence, lift |
+| [Logistics Optimization for Delivery Routes](https://github.com/anvabhijit/Logistics-Optimization-Delivery-Routes) | Delivery delays, route and warehouse performance, service KPIs | SQL, SQLite, Python, BI-ready reporting |
+| [Retail Customer Retention Analytics](https://github.com/anvabhijit/Retail-Customer-Retention-Analytics) | Retention, loyalty, repeat purchases, customer value | Power Query, DAX, Python, interactive dashboard |
+| [Social Media Analytics for Strategic Branding](https://github.com/anvabhijit/Social-Media-Analytics-Strategic-Branding) | Engagement, campaign efficiency, hashtag performance, follower growth | Excel, formulas, charts, Python |
 
 > **Data transparency:** Projects using synthetic demonstration datasets are clearly labeled in their individual repositories. Demonstration metrics are not presented as actual company results.
 
@@ -38,4 +38,4 @@ The following six projects were originally completed as part of Internshala Data
 
 ---
 
-[Browse all project repositories](https://github.com/CROWNxLUFFY?tab=repositories)
+[Browse all project repositories](https://github.com/anvabhijit?tab=repositories)
